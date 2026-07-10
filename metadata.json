@@ -1,0 +1,9 @@
+{
+  "name": "Nami Money",
+  "description": "AI Financial Assistant powered by an interactive anime character Nami, featuring real-time chat, automated voice capabilities, transaction logging, OCR receipt scanning, and VietQR generation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
